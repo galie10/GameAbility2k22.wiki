@@ -52,5 +52,7 @@ We also created, like we just said in the General Presentation, a structure to m
 
 Here are some photos:
 
+![](https://github.com/galie10/hello-world/blob/main/WhatsApp%20Image%202022-02-10%20at%2013.39.01.jpeg) ![](https://github.com/galie10/hello-world/blob/main/WhatsApp%20Image%202022-02-10%20at%2015.42.06.jpeg)
+
 
 
