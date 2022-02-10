@@ -20,7 +20,7 @@ For the graphic part of the code we used a software called Aseprite, which allow
 
 We developed our code in java language, instead Intellij Idea is the software we used to write it.
 
-In this repository, at the code voice, you can see how we translated our ideas in code.
+In this repository, clicking on [here](https://github.com/galie10/GameAbility2k22/tree/main/codice) , you can see how we translated our ideas in code.
 We used aswell many libraries, such as: core.jar, arduino, JSerialComm and InputTastiera.
 
 Here is a screenshot of the class "Griglia", the one that create the game grid and the system of pieces falling.
@@ -37,6 +37,20 @@ The game characters are ispired by the most famous pixel-game in the world, Poke
 The setting is a fantastic scenario where the grid of "forza 4" is on a cloud, surrounded by other 4 characters (a dragon, a normal person, a little Frankestein and a fairy).
 
 > > > ![](https://github.com/galie10/ImmaginiPCTO/blob/main/personaggio.gif)
+
+
+***
+### ARDUINO INTERFACE
+
+To interface the arduino with java, and as a consequence be able to move the hand finger when we want to drop a piece on the grid, we used the arduino and SerialComm libraries (that you can see [here](https://github.com/galie10/GameAbility2k22/tree/main/librerieJava)).
+We created a whole new classed based on the communication between client(java) and server(arduino) and the serial port which the arduino is pysichally connect to.
+
+***
+### LEGO STRUCTURE
+
+We also created, like we just said in the General Presentation, a structure to make sure everyone can use our prothesic hand as a normal one.
+
+Here are some photos:
 
 
 
