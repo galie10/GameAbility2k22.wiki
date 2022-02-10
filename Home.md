@@ -1,6 +1,6 @@
 WELCOME TO THE MIRACLE MAKERS WIKI!!!
 
-> > > > > > > > > > > > > > > > > > ### ![](https://github.com/galie10/ImmaginiPCTO/blob/main/LogoMiracleMakerw.jpg)
+> > > > > > > > > > > > > > > > > ### ![](https://github.com/galie10/ImmaginiPCTO/blob/main/LogoMiracleMakerw.jpg)
 
 
 ***
